@@ -1,0 +1,1 @@
+PASS 648 production SpotIntegration cases including residual OFF and byte isolation

@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Offline compile check of the runtime reference loader against the installed game. -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AssemblyName>InferSSD.PhoenixUltraGI.ShaderBundleReference</AssemblyName>
+    <GamePath Condition="'$(GamePath)'==''">X:\Steam\steamapps\common\FortressCraft  Phoenix</GamePath>
+    <Managed>$(GamePath)\FortressCraftPhoenix_Data\Managed</Managed>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="PhoenixBundleFile.cs" />
+    <Compile Include="PhoenixShaderBundle.cs" />
+    <Compile Include="..\BuilderProject\Assets\PhoenixUltraGI\Editor\PhoenixShaderContract.cs" Link="PhoenixShaderContract.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine" HintPath="$(Managed)\UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(Managed)\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.AssetBundleModule" HintPath="$(Managed)\UnityEngine.AssetBundleModule.dll" Private="false" />
+  </ItemGroup>
+</Project>

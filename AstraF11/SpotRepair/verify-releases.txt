@@ -1,0 +1,174 @@
+PASS layout releases\testing\v0.1.0 files=['CHANGELOG.md', 'Phoenix-Reflections-0.1.0.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-Reflections-0.1.0.zip 38909A76286041A95DE932E8F3D9DBEE5E16E627F31A1E5F91C08826EC07CFDD
+PASS zip CRC integrity (2 entries)
+PASS payload InferSSD.PhoenixReflections/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixReflections/1/plugin_InferSSD.PhoenixReflections.dll listed sha matches zip entry
+PASS layout releases\testing\v0.2.0 files=['CHANGELOG.md', 'Phoenix-ControlCenter-0.2.0.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-ControlCenter-0.2.0.zip 55A8B91BD90F81A898E8B3938EDE7185FEF3B3DCF6958ECC313F8FD4EB50D279
+PASS zip CRC integrity (2 entries)
+PASS payload InferSSD.PhoenixReflections/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixReflections/1/plugin_InferSSD.PhoenixReflections.dll listed sha matches zip entry
+PASS layout releases\testing\v0.2.0-compact files=['CHANGELOG.md', 'Phoenix-ControlCenter-0.2.0-compact.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-ControlCenter-0.2.0-compact.zip EBD5C1CF55741B6A56D56A98D979F66C22661BF3588B24B6A1F8F126055F0677
+PASS zip CRC integrity (2 entries)
+PASS payload InferSSD.PhoenixReflections/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixReflections/1/plugin_InferSSD.PhoenixReflections.dll listed sha matches zip entry
+PASS layout releases\testing\v0.2.0-extra-compact files=['CHANGELOG.md', 'Phoenix-ControlCenter-0.2.0-extra-compact.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-ControlCenter-0.2.0-extra-compact.zip A63070003F85B5054A0E641A9094EE5F7BD74AD8DB33C61CBA1ECC2DACEB2C92
+PASS zip CRC integrity (2 entries)
+PASS payload InferSSD.PhoenixReflections/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixReflections/1/plugin_InferSSD.PhoenixReflections.dll listed sha matches zip entry
+PASS layout releases\testing\v0.2.1 files=['CHANGELOG.md', 'Phoenix-Highlights-0.2.1.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-Highlights-0.2.1.zip B194F3A66BBBD370262AAA0725EDEE64062D950E13492976AE10DA64322ADE6C
+PASS zip CRC integrity (2 entries)
+PASS payload InferSSD.PhoenixReflections/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixReflections/1/plugin_InferSSD.PhoenixReflections.dll listed sha matches zip entry
+PASS layout releases\testing\v0.2.2 files=['CHANGELOG.md', 'Phoenix-Softness-0.2.2.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-Softness-0.2.2.zip E6BA980026BF3C0451E0012A5E804C5894B45DA7BC386F0BAD24088FEB209E52
+PASS zip CRC integrity (2 entries)
+PASS payload InferSSD.PhoenixReflections/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixReflections/1/plugin_InferSSD.PhoenixReflections.dll listed sha matches zip entry
+PASS layout releases\testing\v0.2.3 files=['CHANGELOG.md', 'Phoenix-ControlCenter-0.2.3.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-ControlCenter-0.2.3.zip 99795A3A02B8274788559519B486E7C07D5D9E76DF71A3F0C3EEC74A89683718
+PASS zip CRC integrity (2 entries)
+PASS payload InferSSD.PhoenixReflections/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixReflections/1/plugin_InferSSD.PhoenixReflections.dll listed sha matches zip entry
+PASS layout releases\testing\v0.2.4 files=['CHANGELOG.md', 'Phoenix-Highlights-0.2.4.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-Highlights-0.2.4.zip 128A1491277F4330B447A992AD210AE73602272DA6CC06145CA0F4AE685FF7FC
+PASS zip CRC integrity (2 entries)
+PASS payload InferSSD.PhoenixReflections/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixReflections/1/plugin_InferSSD.PhoenixReflections.dll listed sha matches zip entry
+PASS layout releases\testing\v0.2.5 files=['CHANGELOG.md', 'Phoenix-Advanced-0.2.5.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-Advanced-0.2.5.zip 0DC9EB73884037B93C967674130C01BBAB069F8F9D76C5AE99B9B88B760BC104
+PASS zip CRC integrity (2 entries)
+PASS payload InferSSD.PhoenixReflections/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixReflections/1/plugin_InferSSD.PhoenixReflections.dll listed sha matches zip entry
+PASS layout releases\testing\v0.3.0 files=['CHANGELOG.md', 'Phoenix-Graphics-0.3.0.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-Graphics-0.3.0.zip 9C76DE63F143EBEFB3A33DE50CFA4C8FA294A67B02EF07CD47C74EB49B567DB8
+PASS zip CRC integrity (2 entries)
+PASS payload InferSSD.PhoenixReflections/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixReflections/1/plugin_InferSSD.PhoenixReflections.dll listed sha matches zip entry
+PASS layout releases\testing\v0.3.0-observer files=['CHANGELOG.md', 'Phoenix-GI-0.3.0-observer.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-GI-0.3.0-observer.zip 4B2E91F5425E139FAAB48D73A5E3C2ACAEF7C163C53E71ED1F1F718E86BCA537
+PASS zip CRC integrity (2 entries)
+PASS payload InferSSD.PhoenixUltraGI/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll listed sha matches zip entry
+PASS zip entry InferSSD.PhoenixUltraGI/1/mod.config == archive\gi-diagnostics-0.3-0.5\package\InferSSD.PhoenixUltraGI\1\mod.config
+PASS zip entry InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll == archive\gi-diagnostics-0.3-0.5\package\InferSSD.PhoenixUltraGI\1\plugin_InferSSD.PhoenixUltraGI.dll
+PASS package file count 2 == zip 2
+PASS layout releases\testing\v0.3.1 files=['CHANGELOG.md', 'Phoenix-Refined-0.3.1.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-Refined-0.3.1.zip 5D84218388C14D7C5721F8A9F66F9027EC2A22408A6BEA7B7F851C155A4D7912
+PASS zip CRC integrity (2 entries)
+PASS payload InferSSD.PhoenixReflections/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixReflections/1/plugin_InferSSD.PhoenixReflections.dll listed sha matches zip entry
+PASS layout releases\testing\v0.3.2 files=['CHANGELOG.md', 'Phoenix-Graphics-0.3.2.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-Graphics-0.3.2.zip EA7EC56EA8BFE46C006623781A1B3D846A61E2680BEAA22CAAF1EBC8C42B58F2
+PASS zip CRC integrity (2 entries)
+PASS payload InferSSD.PhoenixReflections/1/plugin_InferSSD.PhoenixReflections.dll listed sha matches zip entry
+PASS payload InferSSD.PhoenixReflections/1/mod.config listed sha matches zip entry
+PASS layout releases\testing\v0.3.3 files=['CHANGELOG.md', 'Phoenix-Graphics-0.3.3.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-Graphics-0.3.3.zip 0942B54D626DF24AB985D90317165CE07E4E415F4669BF723D297BB74B930AEC
+PASS zip CRC integrity (2 entries)
+PASS payload InferSSD.PhoenixReflections/1/plugin_InferSSD.PhoenixReflections.dll listed sha matches zip entry
+PASS payload InferSSD.PhoenixReflections/1/mod.config listed sha matches zip entry
+PASS layout releases\testing\v0.5.0 files=['CHANGELOG.md', 'Phoenix-GI-0.5.0.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-GI-0.5.0.zip 3DECA0E05D8E183AA9831B03AF1A1DB302F2C2C32243A5451DC8F2207C46FDCC
+PASS zip CRC integrity (2 entries)
+PASS payload InferSSD.PhoenixUltraGI/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll listed sha matches zip entry
+PASS zip entry InferSSD.PhoenixUltraGI/1/mod.config == archive\gi-diagnostics-0.3-0.5\package-0.5\InferSSD.PhoenixUltraGI\1\mod.config
+PASS zip entry InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll == archive\gi-diagnostics-0.3-0.5\package-0.5\InferSSD.PhoenixUltraGI\1\plugin_InferSSD.PhoenixUltraGI.dll
+PASS package-0.5 file count 2 == zip 2
+PASS layout releases\testing\v0.5.1 files=['CHANGELOG.md', 'Phoenix-GI-0.5.1.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-GI-0.5.1.zip AFA70A1906E2429DFD557892B61DFC15BA449F40EE5FE59C747B99ECF925D236
+PASS zip CRC integrity (2 entries)
+PASS payload InferSSD.PhoenixUltraGI/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll listed sha matches zip entry
+PASS zip entry InferSSD.PhoenixUltraGI/1/mod.config == archive\gi-diagnostics-0.3-0.5\package-0.5.1\InferSSD.PhoenixUltraGI\1\mod.config
+PASS zip entry InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll == archive\gi-diagnostics-0.3-0.5\package-0.5.1\InferSSD.PhoenixUltraGI\1\plugin_InferSSD.PhoenixUltraGI.dll
+PASS package-0.5.1 file count 2 == zip 2
+PASS layout releases\testing\v0.5.2 files=['CHANGELOG.md', 'Phoenix-GI-0.5.2.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-GI-0.5.2.zip F9B4C175381CB7B81EB0EB5C32B08EFC8E52560F54CD852AA22DDBA9BE6F6164
+PASS zip CRC integrity (2 entries)
+PASS payload InferSSD.PhoenixUltraGI/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll listed sha matches zip entry
+PASS zip entry InferSSD.PhoenixUltraGI/1/mod.config == archive\gi-diagnostics-0.3-0.5\package-0.5.2\InferSSD.PhoenixUltraGI\1\mod.config
+PASS zip entry InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll == archive\gi-diagnostics-0.3-0.5\package-0.5.2\InferSSD.PhoenixUltraGI\1\plugin_InferSSD.PhoenixUltraGI.dll
+PASS package-0.5.2 file count 2 == zip 2
+PASS layout releases\testing\v0.5.3 files=['CHANGELOG.md', 'Phoenix-GI-0.5.3.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-GI-0.5.3.zip FB07CCD14568F5AE39CD5CE708A7AC1364EC1C3B1B0101BCFAF2888774604EC2
+PASS zip CRC integrity (2 entries)
+PASS payload InferSSD.PhoenixUltraGI/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll listed sha matches zip entry
+PASS zip entry InferSSD.PhoenixUltraGI/1/mod.config == archive\gi-diagnostics-0.3-0.5\package-0.5.3\InferSSD.PhoenixUltraGI\1\mod.config
+PASS zip entry InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll == archive\gi-diagnostics-0.3-0.5\package-0.5.3\InferSSD.PhoenixUltraGI\1\plugin_InferSSD.PhoenixUltraGI.dll
+PASS package-0.5.3 file count 2 == zip 2
+PASS layout releases\testing\v0.5.4 files=['CHANGELOG.md', 'Phoenix-GI-0.5.4.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-GI-0.5.4.zip DB87E3517272C42E33EBD4D9028D3C50B81CF838140740AC7346723BFAE4FB4A
+PASS zip CRC integrity (2 entries)
+PASS payload InferSSD.PhoenixUltraGI/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll listed sha matches zip entry
+PASS zip entry InferSSD.PhoenixUltraGI/1/mod.config == archive\gi-diagnostics-0.3-0.5\package-0.5.4\InferSSD.PhoenixUltraGI\1\mod.config
+PASS zip entry InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll == archive\gi-diagnostics-0.3-0.5\package-0.5.4\InferSSD.PhoenixUltraGI\1\plugin_InferSSD.PhoenixUltraGI.dll
+PASS package-0.5.4 file count 2 == zip 2
+PASS layout releases\testing\v0.6.0 files=['CHANGELOG.md', 'Phoenix-GI-0.6.0.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-GI-0.6.0.zip 8135C99AD2BF5369A99150CB79C173FCEEF921893ED7E1E06B501594002E5BF6
+PASS zip CRC integrity (3 entries)
+PASS payload InferSSD.PhoenixUltraGI/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll listed sha matches zip entry
+PASS payload InferSSD.PhoenixUltraGI/1/GI/phoenix_ultra_gi_shaders.bundle listed sha matches zip entry
+PASS zip entry InferSSD.PhoenixUltraGI/1/mod.config == archive\gi-staging-0.6\package-0.6.0\InferSSD.PhoenixUltraGI\1\mod.config
+PASS zip entry InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll == archive\gi-staging-0.6\package-0.6.0\InferSSD.PhoenixUltraGI\1\plugin_InferSSD.PhoenixUltraGI.dll
+PASS zip entry InferSSD.PhoenixUltraGI/1/GI/phoenix_ultra_gi_shaders.bundle == archive\gi-staging-0.6\package-0.6.0\InferSSD.PhoenixUltraGI\1\GI\phoenix_ultra_gi_shaders.bundle
+PASS package-0.6.0 file count 3 == zip 3
+PASS layout releases\testing\v0.6.1 files=['CHANGELOG.md', 'Phoenix-GI-0.6.1.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-GI-0.6.1.zip 3D013E8067B41FA4A6F1A150968ABE339E01AE6E22054D7FADEBEF23DEF54FA3
+PASS zip CRC integrity (3 entries)
+PASS payload InferSSD.PhoenixUltraGI/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll listed sha matches zip entry
+PASS payload InferSSD.PhoenixUltraGI/1/GI/phoenix_ultra_gi_shaders.bundle listed sha matches zip entry
+PASS zip entry InferSSD.PhoenixUltraGI/1/mod.config == archive\gi-staging-0.6\package-0.6.1\InferSSD.PhoenixUltraGI\1\mod.config
+PASS zip entry InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll == archive\gi-staging-0.6\package-0.6.1\InferSSD.PhoenixUltraGI\1\plugin_InferSSD.PhoenixUltraGI.dll
+PASS zip entry InferSSD.PhoenixUltraGI/1/GI/phoenix_ultra_gi_shaders.bundle == archive\gi-staging-0.6\package-0.6.1\InferSSD.PhoenixUltraGI\1\GI\phoenix_ultra_gi_shaders.bundle
+PASS package-0.6.1 file count 3 == zip 3
+PASS layout releases\testing\v0.6.2 files=['CHANGELOG.md', 'Phoenix-GI-0.6.2.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-GI-0.6.2.zip 6DE045051D82B846B4120E37E534E6EFE978E7B08A948C6057E57253B645C302
+PASS zip CRC integrity (3 entries)
+PASS payload InferSSD.PhoenixUltraGI/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll listed sha matches zip entry
+PASS payload InferSSD.PhoenixUltraGI/1/GI/phoenix_ultra_gi_shaders.bundle listed sha matches zip entry
+PASS zip entry InferSSD.PhoenixUltraGI/1/mod.config == archive\gi-staging-0.6\package-0.6.2\InferSSD.PhoenixUltraGI\1\mod.config
+PASS zip entry InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll == archive\gi-staging-0.6\package-0.6.2\InferSSD.PhoenixUltraGI\1\plugin_InferSSD.PhoenixUltraGI.dll
+PASS zip entry InferSSD.PhoenixUltraGI/1/GI/phoenix_ultra_gi_shaders.bundle == archive\gi-staging-0.6\package-0.6.2\InferSSD.PhoenixUltraGI\1\GI\phoenix_ultra_gi_shaders.bundle
+PASS package-0.6.2 file count 3 == zip 3
+PASS layout releases\testing\v0.6.3 files=['CHANGELOG.md', 'Phoenix-GI-0.6.3.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-GI-0.6.3.zip 332B93C224EAB972C3A19286699EF10997A1DC396C9FE934F76FC6B74FAD62B3
+PASS zip CRC integrity (3 entries)
+PASS payload InferSSD.PhoenixUltraGI/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll listed sha matches zip entry
+PASS payload InferSSD.PhoenixUltraGI/1/GI/phoenix_ultra_gi_shaders.bundle listed sha matches zip entry
+PASS zip entry InferSSD.PhoenixUltraGI/1/mod.config == archive\gi-staging-0.6\package-0.6.3\InferSSD.PhoenixUltraGI\1\mod.config
+PASS zip entry InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll == archive\gi-staging-0.6\package-0.6.3\InferSSD.PhoenixUltraGI\1\plugin_InferSSD.PhoenixUltraGI.dll
+PASS zip entry InferSSD.PhoenixUltraGI/1/GI/phoenix_ultra_gi_shaders.bundle == archive\gi-staging-0.6\package-0.6.3\InferSSD.PhoenixUltraGI\1\GI\phoenix_ultra_gi_shaders.bundle
+PASS package-0.6.3 file count 3 == zip 3
+PASS layout releases\testing\v0.6.4 files=['CHANGELOG.md', 'Phoenix-GI-0.6.4.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-GI-0.6.4.zip FB35ED8940D7B4E96860E3103F8CE972EFDBD8A95C1F5316F70D129F7A025B58
+PASS zip CRC integrity (3 entries)
+PASS payload InferSSD.PhoenixUltraGI/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll listed sha matches zip entry
+PASS payload InferSSD.PhoenixUltraGI/1/GI/phoenix_ultra_gi_shaders.bundle listed sha matches zip entry
+PASS zip entry InferSSD.PhoenixUltraGI/1/mod.config == archive\gi-staging-0.6\package-0.6.4\InferSSD.PhoenixUltraGI\1\mod.config
+PASS zip entry InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll == archive\gi-staging-0.6\package-0.6.4\InferSSD.PhoenixUltraGI\1\plugin_InferSSD.PhoenixUltraGI.dll
+PASS zip entry InferSSD.PhoenixUltraGI/1/GI/phoenix_ultra_gi_shaders.bundle == archive\gi-staging-0.6\package-0.6.4\InferSSD.PhoenixUltraGI\1\GI\phoenix_ultra_gi_shaders.bundle
+PASS package-0.6.4 file count 3 == zip 3
+PASS layout releases\testing\v0.6.5 files=['CHANGELOG.md', 'Phoenix-GI-0.6.5.zip', 'SHA256SUMS.txt', 'STATUS.md']
+PASS zip sha Phoenix-GI-0.6.5.zip 540CCDDC7BFA0C790E9C1E731C3F91526B082ACCE4AC5C8E824B4F77B41D1CAF
+PASS zip CRC integrity (3 entries)
+PASS payload InferSSD.PhoenixUltraGI/1/mod.config listed sha matches zip entry
+PASS payload InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll listed sha matches zip entry
+PASS payload InferSSD.PhoenixUltraGI/1/GI/phoenix_ultra_gi_shaders.bundle listed sha matches zip entry
+PASS zip entry InferSSD.PhoenixUltraGI/1/mod.config == build\staging\package-0.6.5\InferSSD.PhoenixUltraGI\1\mod.config
+PASS zip entry InferSSD.PhoenixUltraGI/1/plugin_InferSSD.PhoenixUltraGI.dll == build\staging\package-0.6.5\InferSSD.PhoenixUltraGI\1\plugin_InferSSD.PhoenixUltraGI.dll
+PASS zip entry InferSSD.PhoenixUltraGI/1/GI/phoenix_ultra_gi_shaders.bundle == build\staging\package-0.6.5\InferSSD.PhoenixUltraGI\1\GI\phoenix_ultra_gi_shaders.bundle
+PASS package-0.6.5 file count 3 == zip 3
+TOTAL failures=0

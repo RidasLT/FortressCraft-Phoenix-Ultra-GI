@@ -1,0 +1,1 @@
+PASS 5454 bit-exact Softness.Adjust cases vs packaged 0.2.2, candidate 0.3.3.0

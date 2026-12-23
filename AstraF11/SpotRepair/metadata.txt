@@ -1,0 +1,8 @@
+Entry Astra.ReflectionTest.ReflectionMenu 0.3.3.0
+stride=224
+lightType offset=48
+minRoughness offset=152
+size offset=176
+specularDimmer offset=200
+HDRP hash pinned C25AAFFCC126FC9D3119E9E24338562A62BFCB4786D135B30CB15CEC0B527E00
+PASS compiled metadata, sun dimmer writer isolated, PCSS setter isolated to ShadowOptions, no radius or affectDiffuse setters

@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<!-- The production sources with the game's own assemblies (referenced in place, never copied). Only the two readback classes are doubles. -->
+<PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType><LangVersion>latest</LangVersion><TreatWarningsAsErrors>true</TreatWarningsAsErrors><NoWarn>CS0436;MSB3277;CA2022;SYSLIB0050</NoWarn><EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+<GamePath Condition="'$(GamePath)'==''">X:\Steam\steamapps\common\FortressCraft  Phoenix</GamePath><Managed>$(GamePath)\FortressCraftPhoenix_Data\Managed</Managed></PropertyGroup>
+<ItemGroup><Compile Include="Program.cs;../src/*.cs;../GI/*.cs;../../src/Override.cs;../PhoenixUltraGI/Editor/PhoenixShaderContract.cs;../../../tools/PhoenixShaderBuilder/RuntimeReference/PhoenixBundleFile.cs;../../../tools/PhoenixShaderBuilder/RuntimeReference/PhoenixShaderBundle.cs" Exclude="../GI/DevPanel.cs;../src/ExposureHistory.cs;../src/SceneMeter.cs"/>
+<Reference Include="$(Managed)\Assembly-CSharp.dll;$(Managed)\UnityEngine.dll;$(Managed)\UnityEngine.CoreModule.dll;$(Managed)\UnityEngine.IMGUIModule.dll;$(Managed)\UnityEngine.UIElementsModule.dll;$(Managed)\UnityEngine.TextRenderingModule.dll;$(Managed)\UnityEngine.AssetBundleModule.dll;$(Managed)\UnityEngine.ScreenCaptureModule.dll;$(Managed)\Unity.RenderPipelines.Core.Runtime.dll;$(Managed)\Unity.RenderPipelines.HighDefinition.Runtime.dll;$(Managed)\Unity.RenderPipelines.HighDefinition.Config.Runtime.dll"><Private>false</Private></Reference>
+<AssemblyMetadata Include="Managed" Value="$(Managed)"/></ItemGroup>
+</Project>

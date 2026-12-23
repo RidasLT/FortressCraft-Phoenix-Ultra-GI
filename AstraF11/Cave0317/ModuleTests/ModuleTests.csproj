@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType></PropertyGroup>
+<ItemGroup><Compile Include="../src/Contract.cs;../src/ShareCode.cs;../GI/Settings.cs;../GI/Rules.cs;../GI/Center.cs;../PhoenixUltraGI/Editor/PhoenixShaderContract.cs"/></ItemGroup>
+</Project>

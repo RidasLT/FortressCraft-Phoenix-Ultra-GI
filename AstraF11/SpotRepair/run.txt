@@ -1,0 +1,86 @@
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.29
+PASS assertions=17
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.34
+PASS assertions=26
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.43
+PASS assertions=23
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.41
+PASS assertions=32
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.36
+PASS 101 levels, all 8 types, byte isolation, gating, v3/v4 and defaults
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.34
+PASS pages, 8 types x 101 levels, byte isolation, v4/v5 and reset
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.30
+PASS graphics assertions=27
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.30
+PASS assertions=42
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.37
+PASS 12 Spot Lights page combinations, toggle round trips, persistence and independent resets
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.34
+PASS 648 production SpotIntegration cases including residual OFF and byte isolation
+Original source hashes intact. Tab widths fit. Drag, zoom, palette and slider logic unchanged.
+4K SSR=0 size=859.3x711.4, height +40.3%, rows=6, gap=4.7px, label=22.0px, status=18.0px
+4K SSR=1 size=859.3x820.6, height +38.7%, rows=7, gap=4.7px, label=22.0px, status=18.0px
+PASS simulated geometry, scroll coverage and pointer limits at 6 resolutions
+  Determining projects to restore...
+  Restored E:\AI-Projects\FortressCraft-Phoenix-Ultra-GI\AstraF11\SpotRepair\src\ControlCenter.csproj (in 57 ms).
+  ControlCenter -> E:\AI-Projects\FortressCraft-Phoenix-Ultra-GI\AstraF11\SpotRepair\src\bin\Release\netstandard2.1\InferSSD.PhoenixReflections.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.15
+PASS 5454 bit-exact Softness.Adjust cases vs packaged 0.2.2, candidate 0.3.3.0
+Entry Astra.ReflectionTest.ReflectionMenu 0.3.3.0
+stride=224
+lightType offset=48
+minRoughness offset=152
+size offset=176
+specularDimmer offset=200
+HDRP hash pinned C25AAFFCC126FC9D3119E9E24338562A62BFCB4786D135B30CB15CEC0B527E00
+PASS compiled metadata, sun dimmer writer isolated, PCSS setter isolated to ShadowOptions, no radius or affectDiffuse setters
+0942B54D626DF24AB985D90317165CE07E4E415F4669BF723D297BB74B930AEC  Phoenix-Graphics-0.3.3.zip
+CD64CA4955117413547CD560D1624299DD027348DAB9BA437FD257A1C0A8FC01  InferSSD.PhoenixReflections/1/plugin_InferSSD.PhoenixReflections.dll
+96AA8560701C17E7FB7485493DE97DCAC5ABF3BD8C4B4AFEA67D2C75FF07586D  InferSSD.PhoenixReflections/1/mod.config
+E:\AI-Projects\FortressCraft-Phoenix-Ultra-GI\releases\testing\v0.3.3\Phoenix-Graphics-0.3.3.zip

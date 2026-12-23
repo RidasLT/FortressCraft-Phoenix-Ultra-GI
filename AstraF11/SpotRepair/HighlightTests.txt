@@ -1,0 +1,64 @@
+loaded 1|1|78|1|1
+OK read legacy without writing
+OK no unsupported rows
+OK ignore absent targets
+[AstraReflections] active=test weight=0,75 multiplier=2 mode=Baked roughFilter=False
+[AstraReflections] active=test weight=0,75 multiplier=2 mode=Realtime roughFilter=True
+OK hide filter if baked or already filtered
+[AstraReflections] active=test weight=0,75 multiplier=2 mode=Realtime roughFilter=False
+OK real time floor available
+[AstraReflections] floor rough filtering requested=True
+[AstraReflections] test#2 roughReflections requested=True applied=True
+OK target only eligible floor
+OK preserve probe intensity and weight
+[AstraReflections] floor rough filtering requested=False
+[AstraReflections] test#2 roughReflections requested=False applied=False
+OK restore and retain native filters
+[AstraReflections] floor rough filtering requested=True
+[AstraReflections] test#2 roughReflections requested=True applied=True
+[AstraReflections] test#2 roughReflections requested=False applied=False
+OK inactive probe restored
+[AstraReflections] active=test weight=0,75 multiplier=2 mode=Realtime roughFilter=False
+[AstraReflections] test#2 roughReflections requested=True applied=True
+OK reacquire active probe
+[AstraReflections] rough filter released: external probe change
+OK honor native write
+[AstraReflections] native spotlight sample shapeRadius=0,025 softnessScale=1 requestedSoftness=0% unchanged
+[AstraReflections] active HDRP spotlights with specular=1
+OK eligible spot
+[AstraReflections] spot specular requested=OFF eligible=1 scope=player-render-context
+[AstraReflections] spot specular requested=OFF applied=OFF count=1 original=ON
+OK suppress only spot specular
+OK exclude unrelated lights
+OK nested context
+[AstraReflections] spot specular context ended restored=1 changed=1
+OK restore original flags
+[AstraReflections] spot specular requested=OFF no eligible target
+OK recycled as point before render
+[AstraReflections] spot specular requested=OFF applied=OFF count=1 original=ON
+[AstraReflections] spot specular context ended restored=1 changed=1
+OK missed end safety
+[AstraReflections] floor rough filtering requested=True
+[AstraReflections] test#2 roughReflections requested=True applied=True
+saved 2|1|78|1|1|0|1
+loaded 2|1|78|1|1|0|1
+OK independent persistence and intact legacy
+[AstraReflections] Restore button / Reflections
+[AstraReflections] Restore Game Defaults requested; overrides released
+saved 1|1|100|1|1
+[AstraReflections] test#2 roughReflections requested=False applied=False
+[AstraReflections] spot specular requested=GAME; render override released
+OK restore defaults in flight
+loaded 1|1|100|1|1
+OK persist reset
+[AstraReflections] spot specular requested=OFF eligible=1 scope=player-render-context
+[AstraReflections] floor rough filtering requested=True
+[AstraReflections] test#2 roughReflections requested=True applied=True
+[AstraReflections] spot specular requested=OFF applied=OFF count=1 original=ON
+[AstraReflections] spot specular context ended restored=1 changed=1
+[AstraReflections] test#2 roughReflections requested=False applied=False
+[AstraReflections] Restore Game Defaults requested; overrides released
+OK idempotent release
+ignored invalid settings: FormatException
+OK reject corrupt extended file atomically
+PASS assertions=23

@@ -1,0 +1,66 @@
+OK softness ceiling equals live 0.3.0 log
+OK HDRP float minRoughness eligible for 500 radii 0-0.499
+OK radius 0.5 stays native
+OK native defaults
+OK Spot Lights page present
+OK page order toggle, level, softness
+OK page binds the backend parameters
+OK control kinds and ranges
+OK native markers 100% and 0%
+[AstraReflections] native spotlight sample shapeRadius=0,025 softnessScale=1 requestedSoftness=0% unchanged
+[AstraReflections] active HDRP spotlights with specular=1
+OK toggle visible and ON
+OK unpaired pass leaves native
+OK unpaired pass hides level and softness
+OK hidden rows ignore requests
+OK defaults bind nothing
+OK eligible spot rows counted
+OK level and softness visible
+[AstraReflections] spot softness requested=100%
+OK softness binds copy
+OK softness 100% reaches ceiling
+OK live sample broadened
+OK softness writes only spot minRoughness
+[AstraReflections] Spot specular requested=50%
+OK level scales spot specularDimmer
+OK level skips native OFF, point and projector
+OK level composes with softness
+OK level and softness write only their fields
+[AstraReflections] Spot specular requested=100%
+OK arrow resets level only
+OK softness kept after level reset
+[AstraReflections] Spot specular requested=0%
+OK level 0% removes spot specular
+[AstraReflections] Spot specular requested=50%
+[AstraReflections] spot specular requested=OFF eligible=1 scope=player-render-context
+OK toggle OFF keeps slider preferences
+[AstraReflections] spot specular requested=OFF applied=OFF count=1 original=ON
+OK toggle OFF suppresses only specular
+OK OFF frame left native
+OK OFF has priority over level and softness
+OK OFF hides level and softness
+[AstraReflections] spot specular context ended restored=1 changed=1
+OK context end restores spot specular
+[AstraReflections] spot specular requested=GAME eligible=1 scope=player-render-context
+OK toggle ON reapplies level and softness
+OK direct specular OFF has priority
+OK camera frame gate has priority
+[AstraReflections] Spot specular requested=100%
+[AstraReflections] spot softness requested=0%
+OK point controls never touch spot rows
+OK point softness ignores spots
+[AstraReflections] Spot specular requested=50%
+[AstraReflections] spot softness requested=100%
+[AstraReflections] spot specular requested=OFF eligible=1 scope=player-render-context
+saved 4|1|100|1|1|0|0|100|100|50
+loaded 4|1|100|1|1|0|0|100|100|50
+OK spot settings persist
+[AstraReflections] Restore button / Reflections
+[AstraReflections] Restore Game Defaults requested; overrides released
+saved 1|1|100|1|1
+[AstraReflections] spot specular requested=GAME; render override released
+loaded 1|1|100|1|1
+OK restore defaults returns native spot settings
+OK defaults leave native rows
+OK native view never mutated
+PASS assertions=42

@@ -1,0 +1,9 @@
+  Determining projects to restore...
+  Restored E:\AI-Projects\FortressCraft-Phoenix-Ultra-GI\AstraF11\SpotRepair\src\ControlCenter.csproj (in 57 ms).
+  ControlCenter -> E:\AI-Projects\FortressCraft-Phoenix-Ultra-GI\AstraF11\SpotRepair\src\bin\Release\netstandard2.1\InferSSD.PhoenixReflections.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.15

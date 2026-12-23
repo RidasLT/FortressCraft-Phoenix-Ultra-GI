@@ -1,0 +1,70 @@
+[AstraReflections] native spotlight sample shapeRadius=0,025 softnessScale=1 requestedSoftness=0% unchanged
+[AstraReflections] active HDRP spotlights with specular=1
+[AstraReflections] spot specular requested=OFF eligible=1 scope=player-render-context
+[AstraReflections] spot specular requested=OFF applied=OFF count=1 original=ON
+[AstraReflections] spot specular context ended restored=1 changed=1
+[AstraReflections] spot specular requested=GAME eligible=1 scope=player-render-context
+[AstraReflections] spot softness requested=50%
+[AstraReflections] spot specular requested=OFF eligible=1 scope=player-render-context
+[AstraReflections] spot specular requested=OFF applied=OFF count=1 original=ON
+[AstraReflections] spot specular context ended restored=1 changed=1
+[AstraReflections] spot specular requested=GAME eligible=1 scope=player-render-context
+[AstraReflections] spot softness requested=100%
+[AstraReflections] spot specular requested=OFF eligible=1 scope=player-render-context
+[AstraReflections] spot specular requested=OFF applied=OFF count=1 original=ON
+[AstraReflections] spot specular context ended restored=1 changed=1
+[AstraReflections] spot specular requested=GAME eligible=1 scope=player-render-context
+[AstraReflections] Spot specular requested=50%
+[AstraReflections] spot softness requested=0%
+[AstraReflections] spot specular requested=OFF eligible=1 scope=player-render-context
+[AstraReflections] spot specular requested=OFF applied=OFF count=1 original=ON
+[AstraReflections] spot specular context ended restored=1 changed=1
+[AstraReflections] spot specular requested=GAME eligible=1 scope=player-render-context
+[AstraReflections] spot softness requested=50%
+[AstraReflections] spot specular requested=OFF eligible=1 scope=player-render-context
+[AstraReflections] spot specular requested=OFF applied=OFF count=1 original=ON
+[AstraReflections] spot specular context ended restored=1 changed=1
+[AstraReflections] spot specular requested=GAME eligible=1 scope=player-render-context
+[AstraReflections] spot softness requested=100%
+[AstraReflections] spot specular requested=OFF eligible=1 scope=player-render-context
+[AstraReflections] spot specular requested=OFF applied=OFF count=1 original=ON
+[AstraReflections] spot specular context ended restored=1 changed=1
+[AstraReflections] spot specular requested=GAME eligible=1 scope=player-render-context
+[AstraReflections] Spot specular requested=0%
+[AstraReflections] spot softness requested=0%
+[AstraReflections] spot specular requested=OFF eligible=1 scope=player-render-context
+[AstraReflections] spot specular requested=OFF applied=OFF count=1 original=ON
+[AstraReflections] spot specular context ended restored=1 changed=1
+[AstraReflections] spot specular requested=GAME eligible=1 scope=player-render-context
+[AstraReflections] spot softness requested=50%
+[AstraReflections] spot specular requested=OFF eligible=1 scope=player-render-context
+[AstraReflections] spot specular requested=OFF applied=OFF count=1 original=ON
+[AstraReflections] spot specular context ended restored=1 changed=1
+[AstraReflections] spot specular requested=GAME eligible=1 scope=player-render-context
+[AstraReflections] spot softness requested=100%
+[AstraReflections] spot specular requested=OFF eligible=1 scope=player-render-context
+[AstraReflections] spot specular requested=OFF applied=OFF count=1 original=ON
+[AstraReflections] spot specular context ended restored=1 changed=1
+[AstraReflections] spot specular requested=GAME eligible=1 scope=player-render-context
+[AstraReflections] Spot specular requested=59%
+[AstraReflections] spot softness requested=0%
+[AstraReflections] spot specular requested=OFF eligible=1 scope=player-render-context
+[AstraReflections] spot specular requested=OFF applied=OFF count=1 original=ON
+[AstraReflections] spot specular context ended restored=1 changed=1
+[AstraReflections] spot specular requested=GAME eligible=1 scope=player-render-context
+[AstraReflections] spot softness requested=50%
+[AstraReflections] spot specular requested=OFF eligible=1 scope=player-render-context
+[AstraReflections] spot specular requested=OFF applied=OFF count=1 original=ON
+[AstraReflections] spot specular context ended restored=1 changed=1
+[AstraReflections] spot specular requested=GAME eligible=1 scope=player-render-context
+[AstraReflections] spot softness requested=100%
+[AstraReflections] spot specular requested=OFF eligible=1 scope=player-render-context
+[AstraReflections] spot specular requested=OFF applied=OFF count=1 original=ON
+[AstraReflections] spot specular context ended restored=1 changed=1
+[AstraReflections] spot specular requested=GAME eligible=1 scope=player-render-context
+saved 5|1|100|1|1|1|0|100|47|59|28|73
+loaded 5|1|100|1|1|1|0|100|47|59|28|73
+[AstraReflections] Spot specular requested=100%
+[AstraReflections] Spot specular requested=38%
+[AstraReflections] spot softness requested=0%
+PASS 12 Spot Lights page combinations, toggle round trips, persistence and independent resets

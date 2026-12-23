@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>net10.0</TargetFramework><StartupObject>FoundationTests</StartupObject><OutputType>Exe</OutputType><TreatWarningsAsErrors>true</TreatWarningsAsErrors></PropertyGroup>
+<ItemGroup><Compile Include="../../src/Override.cs;../src/GraphicsPanel.cs;../src/GraphicsState.cs;../src/Pages.cs;../src/Intensity.cs;../src/Softness.cs;../src/SpotIntegration.cs;../src/Controls.cs;../src/Highlights.cs;../src/Contract.cs;../src/ShareCode.cs;../src/Preferences.cs;../src/Reflections.cs"/></ItemGroup>
+</Project>
+
+
+

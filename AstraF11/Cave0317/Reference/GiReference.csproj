@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Phoenix Ultra GI 0.3.7 offline numerical reference (not shipped). Compiles the production
+       Unity-free files GI/LightMath.cs and the shader contract unchanged. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="Transport.cs" />
+    <Compile Include="GpuHarness.cs" />
+    <Compile Include="..\GI\LightMath.cs" Link="Production\LightMath.cs" />
+    <Compile Include="..\GI\Change.cs" Link="Production\Change.cs" />
+    <Compile Include="..\PhoenixUltraGI\Editor\PhoenixShaderContract.cs" Link="Production\PhoenixShaderContract.cs" />
+  </ItemGroup>
+</Project>

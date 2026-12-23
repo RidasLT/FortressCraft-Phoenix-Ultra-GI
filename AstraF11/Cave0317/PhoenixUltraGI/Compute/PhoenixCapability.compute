@@ -1,0 +1,236 @@
+// Phoenix Ultra GI GPU kernels. Contract 0.3.8-gi (kernels 0..5 unchanged since 0.6.0-t0, 6 since 0.6.1-t2,
+// GI kernels 7..13 in PhoenixGI.hlsl: world-space light transport since 0.3.7, albedo probe 13 since 0.3.8,
+// GI Softness filter 14 since 0.3.12).
+// Purpose: future authorized verification of compute dispatch, Texture2DArray UAV,
+// 3D UAV, typed loads and atomics on owned resources, before any GI work.
+// Self-contained: no Unity, HDRP or Core includes. No keywords. All inputs are
+// explicit. Every kernel bounds-checks against _PhxSize.
+//
+// Stats buffer layout (RWStructuredBuffer<uint>, 16 entries, caller clears to
+// { 0, 0xFFFFFFFF, 0, 0, 0, 0, ... } before dispatch):
+//   [0] sample count        [1] min asuint(x) for x >= 0   [2] max asuint(x)
+//   [3] NaN/Inf count        [4] negative count             [5] 3D checksum R
+//   [6] 3D checksum G        [7] 3D checksum B              [8] 3D checksum A
+//   [9] array checksum      [10..15] reserved
+//
+// PhxBufferProbe (T2) samples camera buffers every _PhxRect.xy pixels into _PhxProbe
+// (24 uint, layout PhoenixShaderContract.ProbeStats; caller clears min slots to 0xFFFFFFFF).
+
+#pragma kernel PhxFillArray
+#pragma kernel PhxFill3D
+#pragma kernel PhxStatsArray
+#pragma kernel PhxStatsDepthArray
+#pragma kernel PhxChecksum3D
+#pragma kernel PhxChecksumArray
+#pragma kernel PhxBufferProbe
+#pragma kernel PhxGiClear
+#pragma kernel PhxGiPalette
+#pragma kernel PhxGiDirect
+#pragma kernel PhxGiGather
+#pragma kernel PhxGiTrace
+#pragma kernel PhxGiCompare
+#pragma kernel PhxGiAlbedoProbe
+#pragma kernel PhxGiSmooth
+
+#pragma only_renderers d3d11 vulkan
+
+#include "../Shaders/PhoenixCommon.hlsl"
+
+cbuffer PhoenixCapabilityParams
+{
+    uint4 _PhxSize;   // xyz = extent, w = array slice
+    uint4 _PhxRect;   // xy = origin, zw = extent of the region to analyse
+};
+
+RWTexture2DArray<float4> _PhxOutArray;
+RWTexture3D<float4>      _PhxOut3D;
+Texture2DArray<float4>   _PhxInArray;
+Texture2DArray<float>    _PhxInDepth;
+Texture3D<float4>        _PhxIn3D;
+RWStructuredBuffer<uint> _PhxStats;
+
+cbuffer PhoenixProbeParams
+{
+    float4x4 _PhxInvViewProj;  // HDCamera.mainViewConstants.invViewProjMatrix
+    float4 _PhxProbeInfo;      // x = ndcYSign, y = normal available, z = motion available, w = reversed Z
+    float4 _PhxProbeCamera;    // xyz = camera world position, w = 1 if camera-relative rendering
+};
+Texture2DArray<float4>   _PhxInNormal;
+Texture2DArray<float4>   _PhxInMotion;
+Texture2D<float2>        _ExposureTexture;  // HDRP global, bound by HDRP for all shaders
+RWStructuredBuffer<uint> _PhxProbe;
+
+// Exactly representable in fp16 / fp32: k/16 with k in [0, 15].
+float4 PhxPattern(uint3 p)
+{
+    return float4(float(p.x & 15u), float(p.y & 15u), float(p.z & 15u), 16.0) / 16.0;
+}
+
+uint PhxQuantize16(float v)
+{
+    return uint(v * 16.0 + 0.5);
+}
+
+void PhxAccumulateScalar(float x)
+{
+    InterlockedAdd(_PhxStats[0], 1u);
+    // isfinite is not reliable under fast-math; test the exponent bits explicitly.
+    uint bits = asuint(x);
+    if ((bits & 0x7F800000u) == 0x7F800000u)
+    {
+        InterlockedAdd(_PhxStats[3], 1u);
+        return;
+    }
+    if ((bits & 0x80000000u) != 0u && (bits & 0x7FFFFFFFu) != 0u)
+    {
+        InterlockedAdd(_PhxStats[4], 1u);
+        return;
+    }
+    // For non-negative IEEE floats the uint ordering equals the float ordering.
+    InterlockedMin(_PhxStats[1], bits & 0x7FFFFFFFu);
+    InterlockedMax(_PhxStats[2], bits & 0x7FFFFFFFu);
+}
+
+[numthreads(8, 8, 1)]
+void PhxFillArray(uint3 id : SV_DispatchThreadID)
+{
+    if (!PhxInside(id.xy, _PhxSize.xy)) return;
+    _PhxOutArray[uint3(id.xy, _PhxSize.w)] = PhxPattern(uint3(id.xy, _PhxSize.w));
+}
+
+[numthreads(4, 4, 4)]
+void PhxFill3D(uint3 id : SV_DispatchThreadID)
+{
+    if (any(id >= _PhxSize.xyz)) return;
+    _PhxOut3D[id] = PhxPattern(id);
+}
+
+[numthreads(8, 8, 1)]
+void PhxStatsArray(uint3 id : SV_DispatchThreadID)
+{
+    if (!PhxInside(id.xy, _PhxRect.zw)) return;
+    uint2 p = _PhxRect.xy + id.xy;
+    if (!PhxInside(p, _PhxSize.xy)) return;
+    float4 v = PhxLoadArray4(_PhxInArray, p, _PhxSize.w);
+    // Luminance-like scalar keeps the stats small. Exact channel checks use the checksum kernels.
+    PhxAccumulateScalar(dot(v.rgb, float3(0.2126, 0.7152, 0.0722)));
+}
+
+[numthreads(8, 8, 1)]
+void PhxStatsDepthArray(uint3 id : SV_DispatchThreadID)
+{
+    if (!PhxInside(id.xy, _PhxRect.zw)) return;
+    uint2 p = _PhxRect.xy + id.xy;
+    if (!PhxInside(p, _PhxSize.xy)) return;
+    PhxAccumulateScalar(PhxLoadArray1(_PhxInDepth, p, _PhxSize.w));
+}
+
+[numthreads(4, 4, 4)]
+void PhxChecksum3D(uint3 id : SV_DispatchThreadID)
+{
+    if (any(id >= _PhxSize.xyz)) return;
+    float4 v = _PhxIn3D.Load(int4(int3(id), 0));
+    InterlockedAdd(_PhxStats[5], PhxQuantize16(v.r));
+    InterlockedAdd(_PhxStats[6], PhxQuantize16(v.g));
+    InterlockedAdd(_PhxStats[7], PhxQuantize16(v.b));
+    InterlockedAdd(_PhxStats[8], PhxQuantize16(v.a));
+}
+
+[numthreads(8, 8, 1)]
+void PhxChecksumArray(uint3 id : SV_DispatchThreadID)
+{
+    if (!PhxInside(id.xy, _PhxSize.xy)) return;
+    float4 v = PhxLoadArray4(_PhxInArray, id.xy, _PhxSize.w);
+    InterlockedAdd(_PhxStats[9], PhxQuantize16(v.r) + PhxQuantize16(v.g) + PhxQuantize16(v.b) + PhxQuantize16(v.a));
+}
+
+// ---- T2 buffer probe ---------------------------------------------------------
+void PhxProbeMin(uint slot, float x) { InterlockedMin(_PhxProbe[slot], asuint(max(x, 0.0))); }
+void PhxProbeMax(uint slot, float x) { InterlockedMax(_PhxProbe[slot], asuint(max(x, 0.0))); }
+
+float3 PhxProbePosition(uint2 p, float d)
+{
+    return PhxPositionFromPixel(float2(p) + 0.5, float2(_PhxSize.xy), d, _PhxInvViewProj, _PhxProbeInfo.x);
+}
+
+float3 PhxProbeView(float3 p)
+{
+    return _PhxProbeCamera.w > 0.5 ? p : p - _PhxProbeCamera.xyz;
+}
+
+[numthreads(8, 8, 1)]
+void PhxBufferProbe(uint3 id : SV_DispatchThreadID)
+{
+    if (all(id.xy == 0u))
+    {
+        float2 e = _ExposureTexture.Load(int3(0, 0, 0));
+        _PhxProbe[16] = asuint(e.x);
+        _PhxProbe[17] = asuint(e.y);
+    }
+    if (!PhxInside(id.xy, _PhxRect.zw)) return;
+    uint2 p = id.xy * _PhxRect.xy;
+    if (!PhxInside(p + 1u, _PhxSize.xy)) return;
+    InterlockedAdd(_PhxProbe[0], 1u);
+
+    float3 c = PhxLoadArray4(_PhxInArray, p, PHX_MONO_SLICE).rgb;
+    if (!PhxFinite3(c)) InterlockedAdd(_PhxProbe[10], 1u);
+    else
+    {
+        if (any(c < 0.0)) InterlockedAdd(_PhxProbe[12], 1u);
+        PhxProbeMax(11, PhxLuma(c));
+    }
+
+    if (_PhxProbeInfo.z > 0.5)
+    {
+        float4 raw = PhxLoadArray4(_PhxInMotion, p, PHX_MONO_SLICE);
+        float2 m = PhxDecodeMotion(raw);
+        if (!PhxFinite3(float3(raw.xy, 0.0))) InterlockedAdd(_PhxProbe[15], 1u);
+        else if (dot(m, m) > 1e-12)
+        {
+            InterlockedAdd(_PhxProbe[13], 1u);
+            PhxProbeMax(14, length(m));
+        }
+    }
+
+    float d = PhxLoadArray1(_PhxInDepth, p, PHX_MONO_SLICE);
+    if (!PhxFinite3(float3(d, 0.0, 0.0))) { InterlockedAdd(_PhxProbe[2], 1u); return; }
+    if (PhxIsSky(d, _PhxProbeInfo.w)) { InterlockedAdd(_PhxProbe[1], 1u); return; }
+    PhxProbeMin(3, d);
+    PhxProbeMax(4, d);
+    float3 pos = PhxProbePosition(p, d);
+    float3 view = PhxProbeView(pos);
+    float dist = length(view);
+    PhxProbeMin(18, dist);
+    PhxProbeMax(19, dist);
+
+    bool haveNormal = _PhxProbeInfo.y > 0.5;
+    float3 nd = float3(0.0, 0.0, 0.0);
+    if (haveNormal)
+    {
+        float4 raw = PhxLoadArray4(_PhxInNormal, p, PHX_MONO_SLICE);
+        if (all(raw.rgb == 0.0)) InterlockedAdd(_PhxProbe[5], 1u);
+        nd = PhxDecodeNormalBuffer(raw);
+        float3 an = abs(nd);
+        if (max(an.x, max(an.y, an.z)) > 0.98) InterlockedAdd(_PhxProbe[6], 1u);
+    }
+
+    float dx = PhxLoadArray1(_PhxInDepth, p + uint2(1u, 0u), PHX_MONO_SLICE);
+    float dy = PhxLoadArray1(_PhxInDepth, p + uint2(0u, 1u), PHX_MONO_SLICE);
+    if (PhxIsSky(dx, _PhxProbeInfo.w) || PhxIsSky(dy, _PhxProbeInfo.w)) { InterlockedAdd(_PhxProbe[20], 1u); return; }
+    float3 px = PhxProbePosition(p + uint2(1u, 0u), dx);
+    float3 py = PhxProbePosition(p + uint2(0u, 1u), dy);
+    if (abs(length(PhxProbeView(px)) - dist) > 0.05 * dist || abs(length(PhxProbeView(py)) - dist) > 0.05 * dist)
+    {
+        InterlockedAdd(_PhxProbe[20], 1u);
+        return;
+    }
+    if (!haveNormal) return;
+    float3 ng = normalize(cross(px - pos, py - pos));
+    ng = dot(ng, view) > 0.0 ? -ng : ng;
+    float a = dot(ng, nd);
+    InterlockedAdd(_PhxProbe[7], 1u);
+    if (a > 0.95) InterlockedAdd(_PhxProbe[8], 1u);
+    else if (a < 0.7) InterlockedAdd(_PhxProbe[9], 1u);
+}
+
+#include "PhoenixGI.hlsl"

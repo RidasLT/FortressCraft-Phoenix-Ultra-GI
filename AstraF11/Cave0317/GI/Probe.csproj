@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Stage 0.6-T3 GI prototype, 0.6.5 composition repair build (corrected mip filter, same-frame
+       RGB composite measurement, development views and a temporary keyboard panel). Offline build only. GI cannot arm until the verified bundle
+       SHA-256 is pinned in Gi.cs. -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Version>0.6.5</Version>
+    <AssemblyName>InferSSD.PhoenixUltraGI</AssemblyName>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <GamePath Condition="'$(GamePath)'==''">X:\Steam\steamapps\common\FortressCraft  Phoenix</GamePath>
+    <Managed>$(GamePath)\FortressCraftPhoenix_Data\Managed</Managed>
+    <Shared>..\tools\PhoenixShaderBuilder</Shared>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Shared)\RuntimeReference\PhoenixBundleFile.cs" Link="Shared\PhoenixBundleFile.cs" />
+    <Compile Include="$(Shared)\RuntimeReference\PhoenixShaderBundle.cs" Link="Shared\PhoenixShaderBundle.cs" />
+    <Compile Include="$(Shared)\BuilderProject\Assets\PhoenixUltraGI\Editor\PhoenixShaderContract.cs" Link="Shared\PhoenixShaderContract.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp" HintPath="$(Managed)\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(Managed)\UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(Managed)\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.IMGUIModule" HintPath="$(Managed)\UnityEngine.IMGUIModule.dll" Private="false" />
+    <Reference Include="UnityEngine.TextRenderingModule" HintPath="$(Managed)\UnityEngine.TextRenderingModule.dll" Private="false" />
+    <Reference Include="UnityEngine.AssetBundleModule" HintPath="$(Managed)\UnityEngine.AssetBundleModule.dll" Private="false" />
+    <Reference Include="Unity.RenderPipelines.Core.Runtime" HintPath="$(Managed)\Unity.RenderPipelines.Core.Runtime.dll" Private="false" />
+    <Reference Include="Unity.RenderPipelines.HighDefinition.Runtime" HintPath="$(Managed)\Unity.RenderPipelines.HighDefinition.Runtime.dll" Private="false" />
+    <Reference Include="Unity.RenderPipelines.HighDefinition.Config.Runtime" HintPath="$(Managed)\Unity.RenderPipelines.HighDefinition.Config.Runtime.dll" Private="false" />
+  </ItemGroup>
+</Project>

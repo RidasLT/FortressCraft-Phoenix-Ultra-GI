@@ -1,0 +1,55 @@
+[AstraReflections] active=test weight=0,75 multiplier=2 mode=Realtime roughFilter=False
+[AstraReflections] floor requested=True intensity=50% probes=1
+[AstraReflections] test#2 multiplier original=2 requested=1 applied=1
+[AstraReflections] floor requested=True intensity=25% probes=1
+[AstraReflections] test#2 multiplier original=2 requested=0,5 applied=0,5
+[AstraReflections] floor requested=False intensity=25% probes=1
+[AstraReflections] test#2 weight original=0,75 requested=0 applied=0
+[AstraReflections] test#2 multiplier original=2 requested=0,5 applied=0,5
+[AstraReflections] active=test weight=0,75 multiplier=4 mode=Realtime roughFilter=False
+[AstraReflections] test#2 weight original=0,75 requested=0 applied=0
+[AstraReflections] test#2 multiplier original=4 requested=1 applied=1
+[AstraReflections] test#2 weight restore=0,75 applied=0,75
+[AstraReflections] test#2 multiplier restore=4 applied=4
+[AstraReflections] floor requested=True intensity=0% probes=1
+[AstraReflections] test#2 weight restore=0,75 applied=0,75
+[AstraReflections] test#2 multiplier original=2 requested=0 applied=0
+[AstraReflections] floor requested=True intensity=100% probes=1
+[AstraReflections] test#2 multiplier restore=2 applied=2
+[AstraReflections] floor requested=False intensity=50% probes=1
+[AstraReflections] test#2 weight original=0,75 requested=0 applied=0
+[AstraReflections] test#2 multiplier original=2 requested=1 applied=1
+[AstraReflections] test#2 weight restore=0,75 applied=0,75
+[AstraReflections] test#2 multiplier external change retained=3
+[AstraReflections] Restore Game Defaults requested; overrides released
+[AstraReflections] diagnostic camera=1 bloomFrame=False bloomActive=False intensity=0 threshold=0
+[AstraReflections] camera=1 SSR frame=False volume=True effectiveGate=False directSpecular=False
+[AstraReflections] camera=1 SSR frame=True volume=True effectiveGate=True directSpecular=True
+[AstraReflections] SSR requested=OFF
+[AstraReflections] SSR (value=1 mask=2) original=0 requested=2 applied=2
+[AstraReflections] diagnostic camera=1 bloomFrame=False bloomActive=False intensity=0 threshold=0
+[AstraReflections] camera=1 SSR frame=True volume=True effectiveGate=True directSpecular=True
+[AstraReflections] DirectSpecular requested=OFF
+[AstraReflections] DirectSpecularLighting (value=1 mask=2) original=3 requested=2 applied=2
+[AstraReflections] diagnostic camera=1 bloomFrame=False bloomActive=False intensity=0 threshold=0
+[AstraReflections] camera=1 SSR frame=True volume=True effectiveGate=True directSpecular=True
+[AstraReflections] SSR requested=GAME
+[AstraReflections] SSR (value=1 mask=2) restore=0 applied=0
+[AstraReflections] floor requested=False intensity=0% probes=1
+[AstraReflections] test#2 weight original=0,75 requested=0 applied=0
+[AstraReflections] test#2 multiplier original=3 requested=0 applied=0
+[AstraReflections] test#2 weight restore=0,75 applied=0,75
+[AstraReflections] test#2 multiplier restore=3 applied=3
+[AstraReflections] DirectSpecularLighting (value=1 mask=2) restore=3 applied=3
+[AstraReflections] Restore Game Defaults requested; overrides released
+[AstraReflections] active=test weight=0,75 multiplier=3 mode=Realtime roughFilter=False
+[AstraReflections] diagnostic camera=1 bloomFrame=False bloomActive=False intensity=0 threshold=0
+[AstraReflections] camera=1 SSR frame=True volume=True effectiveGate=True directSpecular=True
+[AstraReflections] floor requested=False intensity=10% probes=1
+[AstraReflections] test#2 weight original=0,75 requested=0 applied=0
+[AstraReflections] test#2 multiplier original=3 requested=0,3 applied=0,3
+[AstraReflections] test#2 weight restore=0,75 applied=0,75
+[AstraReflections] test#2 multiplier restore=3 applied=3
+[AstraReflections] Restore Game Defaults requested; overrides released
+[AstraReflections] active=test weight=0,75 multiplier=3 mode=Realtime roughFilter=False
+PASS assertions=17

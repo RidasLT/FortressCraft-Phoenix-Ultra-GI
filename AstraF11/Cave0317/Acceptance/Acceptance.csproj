@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Phoenix Ultra GI 0.3.8 practical acceptance scenes (2026-12-23, offline, not shipped).
+       Runs the production PhxGiClear / PhxGiDirect / PhxGiGather DXBC on the local GPU through
+       GpuHarness.exe, then renders the GPU face caches with the CPU mirror of the trace
+       interpolation into four panels: direct, incident irradiance, reflected GI, final. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Acceptance.cs" />
+    <Compile Include="..\Reference\Transport.cs" Link="Reference\Transport.cs" />
+    <Compile Include="..\Reference\GpuHarness.cs" Link="Reference\GpuHarness.cs" />
+    <Compile Include="..\GI\LightMath.cs" Link="Production\LightMath.cs" />
+    <Compile Include="..\GI\Change.cs" Link="Production\Change.cs" />
+    <Compile Include="..\PhoenixUltraGI\Editor\PhoenixShaderContract.cs" Link="Production\PhoenixShaderContract.cs" />
+  </ItemGroup>
+</Project>

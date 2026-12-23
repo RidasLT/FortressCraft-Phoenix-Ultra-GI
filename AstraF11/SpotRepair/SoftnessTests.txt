@@ -1,0 +1,45 @@
+OK stride
+OK roughness offset
+OK zero uses original
+OK negative clamped
+OK cap
+OK highlight broadened in model
+OK 220 unrelated bytes preserved including radius and diffuse
+OK 101 steps radius=0
+OK 101 steps radius=0,025
+OK 101 steps radius=0,1
+OK 101 steps radius=0,25
+OK 101 steps radius=0,499
+OK no unrelated types
+OK native OFF
+OK unexpected native data
+OK nonfinite
+OK never sharpen large source
+loaded 2|1|84|1|1|1|1
+OK v2 migration
+OK unverified path hidden
+OK no visible eligible light
+[AstraReflections] spot softness requested=63%
+saved 3|1|84|1|1|1|1|63
+loaded 3|1|84|1|1|1|1|63
+loaded 3|1|84|1|1|1|1|63
+OK v3 round trip
+OK legacy file intact
+OK spot OFF priority
+OK direct OFF priority
+OK effective frame gate
+OK restore slider preference
+OK release hides capability
+[AstraReflections] Restore button / Reflections
+[AstraReflections] Restore Game Defaults requested; overrides released
+saved 1|1|100|1|1
+[AstraReflections] spot specular requested=GAME; render override released
+loaded 1|1|100|1|1
+loaded 1|1|100|1|1
+OK restore defaults
+ignored invalid settings: FormatException
+OK invalid file rejected atomically
+OK future backend unsupported
+OK future provider bounded request
+OK no placeholder UI
+PASS assertions=32

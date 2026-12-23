@@ -1,0 +1,71 @@
+OK defaults without file writes
+OK unsupported rows hidden
+OK unsupported request ignored
+[AstraReflections] active=test weight=0,75 multiplier=2 mode=Realtime roughFilter=False
+[AstraReflections] diagnostic camera=1 bloomFrame=False bloomActive=False intensity=0 threshold=0
+[AstraReflections] camera=1 SSR frame=False volume=True effectiveGate=False directSpecular=True
+OK camera capability filtering
+[AstraReflections] floor requested=True intensity=0% probes=1
+[AstraReflections] test#2 multiplier original=2 requested=0 applied=0
+OK slider clamp
+[AstraReflections] floor requested=True intensity=50% probes=1
+[AstraReflections] test#2 multiplier original=2 requested=1 applied=1
+OK slider backend and persistence
+[AstraReflections] floor requested=False intensity=50% probes=1
+[AstraReflections] test#2 weight original=0,75 requested=0 applied=0
+[AstraReflections] test#2 multiplier original=2 requested=1 applied=1
+OK ground off locks slider
+[AstraReflections] DirectSpecular requested=OFF
+[AstraReflections] DirectSpecularLighting (value=1 mask=2) original=0 requested=2 applied=2
+OK direct specular off
+[AstraReflections] test#2 weight restore=0,75 applied=0,75
+[AstraReflections] test#2 multiplier restore=2 applied=2
+[AstraReflections] DirectSpecularLighting (value=1 mask=2) restore=0 applied=0
+[AstraReflections] Restore Game Defaults requested; overrides released
+OK unload restores game state
+OK round trip
+[AstraReflections] active=test weight=0,75 multiplier=2 mode=Realtime roughFilter=False
+[AstraReflections] floor requested=False intensity=50% probes=1
+[AstraReflections] test#2 weight original=0,75 requested=0 applied=0
+[AstraReflections] test#2 multiplier original=2 requested=1 applied=1
+OK pending camera sample
+[AstraReflections] diagnostic camera=1 bloomFrame=False bloomActive=False intensity=0 threshold=0
+[AstraReflections] camera=1 SSR frame=False volume=True effectiveGate=False directSpecular=True
+[AstraReflections] DirectSpecular requested=OFF
+[AstraReflections] DirectSpecularLighting (value=1 mask=2) original=0 requested=2 applied=2
+OK apply after sample
+[AstraReflections] Restore button / Reflections
+[AstraReflections] test#2 weight restore=0,75 applied=0,75
+[AstraReflections] test#2 multiplier restore=2 applied=2
+[AstraReflections] DirectSpecularLighting (value=1 mask=2) restore=0 applied=0
+[AstraReflections] Restore Game Defaults requested; overrides released
+[AstraReflections] spot specular requested=GAME; render override released
+OK restore button
+OK restore persisted via replacement
+[AstraReflections] diagnostic camera=1 bloomFrame=False bloomActive=False intensity=0 threshold=0
+[AstraReflections] camera=1 SSR frame=True volume=True effectiveGate=True directSpecular=True
+[AstraReflections] DirectSpecular requested=OFF
+[AstraReflections] DirectSpecularLighting (value=1 mask=2) original=0 requested=2 applied=2
+OK serial camera gates
+[AstraReflections] diagnostic camera=1 bloomFrame=False bloomActive=False intensity=0 threshold=0
+[AstraReflections] camera=1 SSR frame=True volume=True effectiveGate=True directSpecular=True
+[AstraReflections] SSR requested=OFF
+[AstraReflections] SSR (value=1 mask=2) original=0 requested=2 applied=2
+OK SSR after fresh sample
+[AstraReflections] Restore button / Reflections
+[AstraReflections] SSR (value=1 mask=2) restore=0 applied=0
+[AstraReflections] DirectSpecularLighting (value=1 mask=2) restore=0 applied=0
+[AstraReflections] Restore Game Defaults requested; overrides released
+[AstraReflections] spot specular requested=GAME; render override released
+[AstraReflections] Restore Game Defaults requested; overrides released
+OK reject malformed settings
+OK reject malformed settings
+OK reject malformed settings
+OK reject malformed settings
+OK reject malformed settings
+OK reject malformed settings
+OK failed persistence reported
+OK adapter connected
+OK duplicate rejected
+OK idempotent adapter release
+PASS assertions=26
